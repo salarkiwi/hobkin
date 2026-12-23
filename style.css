@@ -1,0 +1,16 @@
+:root { --ink:#3D2E24; --cream:#FDF6EB; --teal:#1B6A7A; --marigold:#F5B532; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--cream); color:var(--ink); font:500 17px/1.6 ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif }
+main { max-width:640px; margin:0 auto; padding:32px 20px 64px }
+h1 { font-size:32px; line-height:1.2; font-weight:800; margin:0 0 12px; text-wrap:balance }
+h2 { font-size:21px; font-weight:800; margin:36px 0 8px }
+p,li { max-width:62ch } li { margin:6px 0 }
+a { color:var(--teal); font-weight:700 }
+.door { text-align:center }
+.door img { width:min(280px,70vw); height:auto }
+.door p { margin-inline:auto }
+.code { display:inline-block; margin:20px 0 8px; padding:16px 24px; border-radius:20px; background:#fff; color:var(--teal); font:800 30px/1.2 ui-monospace,Menlo,monospace; letter-spacing:1px; user-select:all }
+.go { display:block; max-width:360px; margin:20px auto; padding:16px; border-radius:20px; background:var(--teal); color:#fff; font-size:18px; font-weight:700; text-decoration:none; box-shadow:0 5px 0 #1b6a7a59 }
+.go:focus-visible,a:focus-visible { outline:3px solid var(--marigold); outline-offset:3px }
+.small { font-size:15px; opacity:.75 }
+[hidden] { display:none !important }
